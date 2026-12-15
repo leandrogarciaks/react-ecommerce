@@ -1,10 +1,10 @@
 import './App.css';
+import { Header } from './components/Header';
 
 function App() {
   return (
     <>
-      <h1>Hola Mundo!</h1>
-      <p>React E-commerce</p>
+      <Header />
     </>
   );
 }
