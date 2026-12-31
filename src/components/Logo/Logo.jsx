@@ -1,7 +1,7 @@
 export const Logo = () => {
   return (
     <>
-      <div className="logo-content">
+      <div className="logo-content order-2 flex-1 pl-5 lg:order-1 lg:flex-none lg:pl-0">
         <a href="#">
           <p className="flex items-center gap-2.5">
             <svg
